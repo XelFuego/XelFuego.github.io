@@ -567,13 +567,6 @@
                     </svg>
                   </div>
 
-                  <!-- Discreet Hover Pill Button: "Ganti Foto" -->
-                  <label for="photo-upload-input" class="apple-btn cursor-pointer absolute top-3 right-3 opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-250 px-3 py-1.5 rounded-full bg-[#030B1A]/75 backdrop-blur-md border border-[#5AC8FA]/50 text-[11px] font-semibold text-white flex items-center gap-1.5 shadow-lg">
-                    <i data-lucide="camera" class="w-3.5 h-3.5 text-[#5AC8FA]"></i>
-                    <span>Ganti Foto</span>
-                    <input id="photo-upload-input" type="file" accept="image/*" class="hidden" />
-                  </label>
-
                   <!-- Bottom Floating Liquid Glass Status Pill -->
                   <div class="absolute bottom-3 inset-x-3 rounded-full bg-[#030B1A]/75 backdrop-blur-md border border-[#5AC8FA]/45 px-3.5 py-1.5 flex items-center justify-center gap-2 shadow-lg">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
@@ -1052,171 +1045,219 @@
       <div id="cert-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         
         <!-- 1. Dicoding Project Management -->
-        <div data-category="management" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="management" onclick="openCertViewer(0)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">Dicoding Indonesia</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">27 Mei 2026 – 27 Mei 2029</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Belajar Dasar Manajemen Proyek</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Belajar Dasar Manajemen Proyek</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: 07Z67D65WPQR
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">ID: 07Z67D65WPQR</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 2. PNETLab -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(1)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 25-06-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Belajar Simulasi Jaringan dengan PNETLab</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Belajar Simulasi Jaringan dengan PNETLab</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1719318009-4357-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1719318009-4357-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 3. Dart Dasar -->
-        <div data-category="programming" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="programming" onclick="openCertViewer(2)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 22-08-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Pemrograman Dart Dasar</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Pemrograman Dart Dasar</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1724301674-4210-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1724301674-4210-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 4. MikroTik Dasar -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(3)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 27-03-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">MikroTik Basic Networking (MikroTik Dasar)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">MikroTik Basic Networking (MikroTik Dasar)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1711517156-182-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1711517156-182-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 5. Jaringan Komputer Dasar -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(4)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 29-08-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Computer Networking (Jaringan Komputer Dasar)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Computer Networking (Jaringan Komputer Dasar)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1724929940-180-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1724929940-180-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 6. Course OOP -->
-        <div data-category="programming" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="programming" onclick="openCertViewer(5)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 29-08-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Course Object-Oriented Programming (OOP)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Course Object-Oriented Programming (OOP)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1724929041-10704-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1724929041-10704-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 7. Cisco Dasar -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(6)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 02-04-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Cisco Networking Basics (Cisco Dasar)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Cisco Networking Basics (Cisco Dasar)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1712024054-184-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1712024054-184-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 8. Linux Fundamentals -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(7)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 23-07-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Linux Fundamentals (Belajar Linux dari Nol+)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Linux Fundamentals (Belajar Linux dari Nol+)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1721743658-11033-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1721743658-11033-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 9. Cyber Security Dasar -->
-        <div data-category="programming" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="programming" onclick="openCertViewer(8)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">ID-Networkers</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Valid until 01-10-2027</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Cybersecurity Fundamentals (Cyber Security Dasar)</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Cybersecurity Fundamentals (Cyber Security Dasar)</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8]">
-            ID: IDN-1727777606-13888-32466
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-mono text-[#2B4570] dark:text-[#9CC0E8] truncate">IDN-1727777606-13888-32466</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 10. How the Internet Works -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(9)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">Verified Certificate</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">2024</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">How the Internet Works Certificate</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">How the Internet Works Certificate</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">
-            Core Web &amp; Internet Infrastructure
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8] truncate">Web Infrastructure</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 11. Kubernetes -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(10)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">Verified Certificate</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Cloud &amp; Containers</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Deploy Scalable Application on Kubernetes Certificate</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Deploy Scalable Application on Kubernetes Certificate</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">
-            Container Orchestration &amp; Deployment
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8] truncate">Container Orchestration</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
         <!-- 12. Proxmox VE -->
-        <div data-category="networking" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between">
+        <div data-category="networking" onclick="openCertViewer(11)" role="button" tabindex="0" class="cert-card liquid-glass card-hover rounded-2xl p-5 flex flex-col justify-between cursor-pointer group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#007AFF] dark:text-[#5AC8FA]">Verified Certificate</span>
               <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">Virtualization</span>
             </div>
-            <h3 class="text-base font-bold leading-snug">Introduction Virtualization with Proxmox VE Certificate</h3>
+            <h3 class="text-base font-bold leading-snug group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">Introduction Virtualization with Proxmox VE Certificate</h3>
           </div>
-          <p class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 text-[11px] text-[#2B4570] dark:text-[#9CC0E8]">
-            Hypervisor &amp; Virtual Server Management
-          </p>
+          <div class="mt-3 pt-2.5 border-t border-[#5AC8FA]/20 flex items-center justify-between gap-2">
+            <span class="text-[11px] text-[#2B4570] dark:text-[#9CC0E8] truncate">Hypervisor Management</span>
+            <span class="apple-blue-pill px-2.5 py-1 rounded-lg text-[11px] font-semibold shrink-0">
+              <i data-lucide="eye" class="w-3 h-3 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+              <span>Lihat Sertifikat</span>
+            </span>
+          </div>
         </div>
 
       </div>
@@ -1231,62 +1272,116 @@
         <h2 class="section-heading text-2xl sm:text-4xl font-bold mt-1">Testimonials</h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         
-        <div class="liquid-glass card-hover rounded-[2rem] p-7 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+        <!-- Left Column: Salman Alfaris (4 Stars) & Mr Cuhendra (5 Stars) -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Testimonial 1: Salman Alfaris (Bintang 4) -->
+          <div class="liquid-glass card-hover rounded-[2rem] p-7 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]" aria-label="4 out of 5 stars">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 opacity-30"></i>
+                </div>
+                <span class="apple-blue-pill px-2.5 py-0.5 rounded-full text-[11px] font-semibold">4.0 / 5.0</span>
+              </div>
+              <p class="text-sm sm:text-base text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
+                "Dari segi pekerjaan, hasilnya rapi dan sesuai dengan harapan. Pengerjaannya cepat dan tepat dengan deadline meskipun cukup sering revisi. Oleh karena itu, saya menyarankan untuk memberikan brief terlebih dahulu sebelum deal mengenai hal apa saja yang harus dilakukan dan tidak boleh dilakukan"
+              </p>
             </div>
-            <p class="text-sm sm:text-base text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
-              "Rifky memiliki tingkat ketelitian yang sangat tinggi dalam menyusun dan memverifikasi dokumen administrasi serta CV standar Jepang (Rirekisho). Sangat rapi dan bertanggung jawab."
-            </p>
+            <div class="mt-6 pt-4 border-t border-[#5AC8FA]/20">
+              <p class="text-sm font-bold">Salman Alfaris</p>
+              <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">Ketua OSIS Masa Bakti 2025/2026</p>
+            </div>
           </div>
-          <div class="mt-6 pt-4 border-t border-[#5AC8FA]/20">
-            <p class="text-sm font-bold">Administrative Division Supervisor</p>
-            <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">LPK Fujiyama Indo Gakkou</p>
+
+          <!-- Testimonial 2: Mr Cuhendra (Bintang 5) -->
+          <div class="liquid-glass card-hover rounded-[2rem] p-7 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]" aria-label="5 out of 5 stars">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="apple-blue-pill px-2.5 py-0.5 rounded-full text-[11px] font-semibold">5.0 / 5.0</span>
+              </div>
+              <p class="text-sm sm:text-base text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
+                "Mampu memahami dan menyerap materi baru dengan baik, responsif terhadap arahan, tanggap dalam menangani permasalahan di lapangan, memiliki kemampuan komunikasi yang baik, serta menunjukkan kemauan untuk terus belajar dan mengembangkan kompetensi diri."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-[#5AC8FA]/20">
+              <p class="text-sm font-bold">Mr Cuhendra</p>
+              <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">Pembimbing Teknisi Jaringan &amp; Teknisi Hardware (Teaching Factory)</p>
+            </div>
           </div>
+
         </div>
 
-        <div class="liquid-glass card-hover rounded-[2rem] p-7 flex flex-col justify-between">
+        <!-- Right Column: Ibu Hj. Tini Rustini, S.Sos,- M.Pd. (Bintang 5) -->
+        <div class="lg:col-span-7 liquid-glass card-hover rounded-[2rem] p-7 sm:p-8 flex flex-col justify-between">
           <div class="space-y-4">
-            <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]" aria-label="5 out of 5 stars">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="apple-blue-pill px-3 py-1 rounded-full text-[11px] font-semibold">
+                <i data-lucide="badge-check" class="w-3.5 h-3.5 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+                <span>Official Recommendation • 5.0 / 5.0</span>
+              </span>
             </div>
-            <p class="text-sm sm:text-base text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
-              "Responsif dalam menangani troubleshooting perangkat keras, instalasi sistem, serta pencatatan dokumentasi IT harian. Disiplin dan mudah bekerja sama dalam tim."
-            </p>
-          </div>
-          <div class="mt-6 pt-4 border-t border-[#5AC8FA]/20">
-            <p class="text-sm font-bold">IT Support Mentor</p>
-            <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">PT Mada Wikri Tunggal</p>
-          </div>
-        </div>
 
-        <div class="liquid-glass card-hover rounded-[2rem] p-7 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="flex items-center gap-1 text-[#0A84FF] dark:text-[#5AC8FA]">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <div class="space-y-3 text-xs sm:text-sm text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
+              <p class="font-bold text-sm sm:text-base text-[#06152D] dark:text-white tracking-wide uppercase">
+                TESTIMONI DARI WAKA KESISWAAN UNTUK MUHAMMAD RIFKY UBAIDILLAH SEBAGAI SISWA AKTIF DI OSIS
+              </p>
+              <p>Saya Tini Rustini selaku Waka Kesiswaan memberikan testimoni kepada :</p>
+              <div class="rounded-2xl bg-[#0A84FF]/10 dark:bg-[#061634]/65 border border-[#5AC8FA]/30 p-3.5 space-y-1 font-medium">
+                <p><span class="text-[#007AFF] dark:text-[#5AC8FA] font-semibold">Nama :</span> Muhammad Rifky Ubadilah</p>
+                <p><span class="text-[#007AFF] dark:text-[#5AC8FA] font-semibold">Jabatan :</span> Sekretaris</p>
+                <p><span class="text-[#007AFF] dark:text-[#5AC8FA] font-semibold">Periode :</span> 2025/2026</p>
+              </div>
+              <p>
+                Bahwa yang bersangkutan adalah siswa yang aktif, disiplin, dan bertanggung jawab selama menjabat sebagai pengurus OSIS SMK Negeri 1 Patrol.
+              </p>
+              <p>
+                Selama masa jabatannya, beliau telah menunjukkan kepemimpinan yang baik, mampu bekerja sama dalam tim, serta berkontribusi nyata dalam berbagai kegiatan sekolah, seperti MPLS, Porak, Milad, Perpisahan dan Bakti Sosial.
+              </p>
+              <p>
+                Kami menilai yang bersangkutan memiliki karakter yang baik, sopan, dan dapat menjadi teladan bagi siswa lain.
+              </p>
+              <p>
+                Teruslah jadi pemimpin yang rendah hati dimanapun kamu berada. Sukses selalu!
+              </p>
+              <p>
+                Saya yakin ia akan menjadi aset yang berharga di lingkungan manapun.
+              </p>
+              <p>
+                Testimoni ini dibuat untuk dapat dipergunakan sebagaimana mestinya.
+              </p>
+              <div class="pt-2 text-xs sm:text-sm">
+                <p>Patrol, Desember 2026</p>
+                <p class="mt-2">Waka Kesiswaan</p>
+                <p class="font-bold text-[#06152D] dark:text-white mt-3">Hj. Tini Rustini, S.Sos,- M.Pd.</p>
+                <p class="text-xs font-mono text-[#007AFF] dark:text-[#5AC8FA]">NIP. 19710620 200701 2 007</p>
+              </div>
             </div>
-            <p class="text-sm sm:text-base text-[#2B4570] dark:text-[#E2F0FF] leading-relaxed">
-              "Sebagai Sekretaris OSIS dan panitia acara sekolah, Rifky konsisten menjaga kerapian arsip, notulensi rapat, proposal, serta rundown kegiatan tepat waktu."
-            </p>
           </div>
+
           <div class="mt-6 pt-4 border-t border-[#5AC8FA]/20">
-            <p class="text-sm font-bold">Student Organization &amp; TJKT Advisor</p>
-            <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">SMK Negeri 1 Patrol</p>
+            <p class="text-sm font-bold">Ibu Tini Rustini (Hj. Tini Rustini, S.Sos,- M.Pd.)</p>
+            <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">WAKA Kesiswaan SMK Negeri 1 Patrol</p>
           </div>
         </div>
 
@@ -1329,16 +1424,16 @@
 
               <!-- Phone Card -->
               <div class="liquid-glass rounded-2xl p-4 flex items-center justify-between gap-3">
-                <a href="tel:08515000510" class="flex items-center gap-3.5 min-w-0 group">
+                <a href="tel:085150005105" class="flex items-center gap-3.5 min-w-0 group">
                   <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0284C7] to-[#0A84FF] text-white flex items-center justify-center shrink-0 shadow">
                     <i data-lucide="phone" class="w-5 h-5"></i>
                   </div>
                   <div class="min-w-0">
                     <p class="text-xs text-[#007AFF] dark:text-[#5AC8FA]">Nomor Telepon / WhatsApp</p>
-                    <p class="text-sm sm:text-base font-bold truncate group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">08515000510</p>
+                    <p class="text-sm sm:text-base font-bold truncate group-hover:text-[#007AFF] dark:group-hover:text-[#5AC8FA] transition-colors">085150005105</p>
                   </div>
                 </a>
-                <button type="button" onclick="copyText('08515000510', 'Nomor telepon berhasil disalin!')" class="apple-btn apple-blue-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold">
+                <button type="button" onclick="copyText('085150005105', 'Nomor telepon berhasil disalin!')" class="apple-btn apple-blue-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold">
                   Copy
                 </button>
               </div>
@@ -1369,7 +1464,7 @@
                   <i data-lucide="mail" class="w-4 h-4"></i>
                   <span>Send via Email</span>
                 </button>
-                <a href="https://wa.me/628515000510" target="_blank" rel="noopener noreferrer" class="apple-btn apple-blue-pill px-5 py-3 rounded-xl text-sm font-semibold">
+                <a href="https://wa.me/6285150005105" target="_blank" rel="noopener noreferrer" class="apple-btn apple-blue-pill px-5 py-3 rounded-xl text-sm font-semibold">
                   <i data-lucide="message-circle" class="w-4 h-4 text-[#007AFF] dark:text-[#5AC8FA]"></i>
                   <span>WhatsApp Direct</span>
                 </a>
@@ -1447,6 +1542,96 @@
     </div>
   </div>
 
+  <!-- Protected View-Only Certificate Preview Modal (Anti-Download) -->
+  <div id="cert-viewer-modal" oncontextmenu="return false;" class="fixed inset-0 z-[85] hidden items-center justify-center p-3 sm:p-6 bg-[#030B1A]/80 backdrop-blur-lg select-none">
+    <div class="liquid-glass rounded-[2rem] max-w-2xl w-full p-5 sm:p-7 space-y-4 relative border border-[#5AC8FA]/55 shadow-2xl">
+      
+      <!-- Top Control Header -->
+      <div class="flex items-center justify-between gap-3">
+        <div class="apple-blue-pill px-3.5 py-1 rounded-full text-xs font-semibold">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-[#007AFF] dark:text-[#5AC8FA]"></i>
+          <span>View-Only Mode • Tidak Dapat Diunduh</span>
+        </div>
+        <button type="button" onclick="closeCertViewer()" aria-label="Tutup Sertifikat" class="apple-btn apple-blue-pill w-9 h-9 rounded-full justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Visual Digital Certificate Document Frame -->
+      <div id="cert-document-canvas" class="relative rounded-2xl overflow-hidden border-2 border-[#5AC8FA]/50 bg-gradient-to-br from-[#F8FBFF] via-[#EDF5FF] to-[#DCEBFF] dark:from-[#071836] dark:via-[#0A224B] dark:to-[#041026] p-6 sm:p-9 text-center shadow-inner">
+        
+        <!-- Decorative Corner Ribbons -->
+        <div class="absolute top-0 left-0 w-24 h-24 bg-gradient-to-br from-[#007AFF]/25 to-transparent pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-tl from-[#38BDF8]/25 to-transparent pointer-events-none"></div>
+
+        <!-- Diagonal Anti-Save Watermark -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.07] dark:opacity-[0.09] -rotate-12">
+          <span class="text-2xl sm:text-4xl font-black tracking-widest uppercase text-[#007AFF] dark:text-[#5AC8FA] whitespace-nowrap">
+            VERIFIED • VIEW ONLY
+          </span>
+        </div>
+
+        <!-- Certificate Content -->
+        <div class="relative z-10 space-y-4">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#007AFF]/15 border border-[#007AFF]/35 text-xs font-bold uppercase tracking-widest text-[#007AFF] dark:text-[#5AC8FA]">
+            <i data-lucide="award" class="w-4 h-4"></i>
+            <span id="cert-view-issuer">Issuer</span>
+          </div>
+
+          <div class="space-y-1">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#2B4570] dark:text-[#9CC0E8]">
+              Certificate of Completion / Competency
+            </p>
+            <p class="text-xs text-[#2B4570] dark:text-[#9CC0E8]">Diberikan kepada:</p>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-[#06152D] dark:text-white tracking-tight pt-1">
+              Muhammad Rifky Ubaidillah
+            </h3>
+          </div>
+
+          <div class="max-w-lg mx-auto py-3 px-4 rounded-2xl bg-white/70 dark:bg-[#030B1A]/55 border border-[#5AC8FA]/35 space-y-1.5">
+            <p class="text-xs text-[#2B4570] dark:text-[#9CC0E8]">Telah menyelesaikan dan lulus kompetensi pada program:</p>
+            <h4 id="cert-view-title" class="text-base sm:text-xl font-bold text-[#0055D4] dark:text-[#5AC8FA]">
+              Course Title
+            </h4>
+            <p id="cert-view-details" class="text-xs text-[#2B4570] dark:text-[#D8EBFF] leading-relaxed pt-1">
+              Details
+            </p>
+          </div>
+
+          <!-- Metadata & Signatory Footer -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 text-left text-xs border-t border-[#5AC8FA]/25">
+            <div class="space-y-1">
+              <p class="text-[#2B4570] dark:text-[#9CC0E8]">Nomor Sertifikat:</p>
+              <p id="cert-view-id" class="font-mono font-bold text-[#06152D] dark:text-white">ID</p>
+              <p id="cert-view-date" class="text-[11px] text-[#007AFF] dark:text-[#5AC8FA]">Validity</p>
+            </div>
+            <div class="sm:text-right space-y-1">
+              <p class="text-[#2B4570] dark:text-[#9CC0E8]">Disahkan Oleh:</p>
+              <p id="cert-view-signatory" class="font-bold text-[#06152D] dark:text-white">Signatory</p>
+              <p id="cert-view-verify" class="text-[11px] font-mono text-[#007AFF] dark:text-[#5AC8FA] truncate">Verification</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transparent Shield Overlay Blocking Drag/Save -->
+        <div class="absolute inset-0 z-20 bg-transparent" oncontextmenu="return false;" ondragstart="return false;"></div>
+      </div>
+
+      <!-- Bottom Navigation Between Certificates -->
+      <div class="flex items-center justify-between gap-2 pt-1">
+        <button type="button" onclick="navigateCert(-1)" class="apple-btn apple-blue-pill px-4 py-2 rounded-xl text-xs font-semibold">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          <span>Sebelumnya</span>
+        </button>
+        <span id="cert-view-counter" class="text-xs font-semibold text-[#2B4570] dark:text-[#9CC0E8]">1 / 12</span>
+        <button type="button" onclick="navigateCert(1)" class="apple-btn apple-blue-pill px-4 py-2 rounded-xl text-xs font-semibold">
+          <span>Berikutnya</span>
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- ========================================================================
        INTERACTIVE JAVASCRIPT ENGINE
        ======================================================================== -->
@@ -1513,34 +1698,168 @@
       });
     });
 
-    // 5. Hero Portrait Photo Instant LocalStorage Preview
-    const photoInput = document.getElementById('photo-upload-input');
-    const portraitImg = document.getElementById('heroPortraitImg');
-    const photoPlaceholder = document.getElementById('heroPhotoPlaceholder');
+    // 5. Verified Certificates Data & View-Only Protected Modal Engine
+    const certificatesData = [
+      {
+        issuer: 'Dicoding Indonesia • Google Developers Authorized Training Partner',
+        title: 'Belajar Dasar Manajemen Proyek',
+        id: '07Z67D65WPQR',
+        date: 'Diterbitkan: 27 Mei 2026 • Berlaku hingga: 27 Mei 2029',
+        signatory: 'Narenda Wicaksono — Chief Executive Officer Dicoding Indonesia',
+        verify: 'Verifikasi: dicoding.com/certificates/07Z67D65WPQR',
+        details: 'Kompetensi Kelulusan (11 Jam): Pengenalan Manajemen Proyek, Siklus & Metodologi (Waterfall, Agile, Lean, Six Sigma), Struktur & Budaya Organisasi (PMO), serta Mengejar Karier Manajemen Proyek.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Belajar Simulasi Jaringan dengan PNETLab',
+        id: 'IDN-1719318009-4357-32466',
+        date: 'Berlaku sampai dengan: 25-06-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Simulasi topologi jaringan virtual, konfigurasi router & switch multi-vendor, serta pengujian konektivitas jaringan terpadu menggunakan PNETLab.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Pemrograman Dart Dasar',
+        id: 'IDN-1724301674-4210-32466',
+        date: 'Berlaku sampai dengan: 22-08-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Dasar sintaks bahasa pemrograman Dart, tipe data, struktur kontrol, fungsi, koleksi data, dan penerapan logika pemrograman modern.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'MikroTik Basic Networking (MikroTik Dasar)',
+        id: 'IDN-1711517156-182-32466',
+        date: 'Berlaku sampai dengan: 27-03-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Konfigurasi dasar RouterOS MikroTik, manajemen IP Address, DHCP, NAT, Firewall dasar, manajemen bandwidth, serta routing statis.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Computer Networking (Jaringan Komputer Dasar)',
+        id: 'IDN-1724929940-180-32466',
+        date: 'Berlaku sampai dengan: 29-08-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Fondasi jaringan komputer, model OSI & TCP/IP, pengalamatan IPv4/Subnetting, perangkat jaringan, serta protokol komunikasi data.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Course Object-Oriented Programming (OOP)',
+        id: 'IDN-1724929041-10704-32466',
+        date: 'Berlaku sampai dengan: 29-08-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Konsep pemrograman berorientasi objek: Class, Object, Encapsulation, Inheritance, Polymorphism, dan Abstraction.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Cisco Networking Basics (Cisco Dasar)',
+        id: 'IDN-1712024054-184-32466',
+        date: 'Berlaku sampai dengan: 02-04-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Pengoperasian Cisco IOS CLI, konfigurasi VLAN, Inter-VLAN Routing, Switching dasar, dan verifikasi konektivitas perangkat Cisco.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Linux Fundamentals (Belajar Linux dari Nol+)',
+        id: 'IDN-1721743658-11033-32466',
+        date: 'Berlaku sampai dengan: 23-07-2027',
+        signatory: 'Dedi Gunawan, M.T., CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Administrasi sistem operasi Linux, perintah dasar terminal CLI, manajemen file & hak akses, manajemen user, serta layanan jaringan dasar.'
+      },
+      {
+        issuer: 'ID-Networkers (IDN.ID) • Indonesian IT Expert Factory',
+        title: 'Cybersecurity Fundamentals (Cyber Security Dasar)',
+        id: 'IDN-1727777606-13888-32466',
+        date: 'Berlaku sampai dengan: 01-10-2027',
+        signatory: 'Dedi Gunawan, CCIE — CEO of ID-Networkers (IDN.ID)',
+        verify: 'Verifikasi: lms.idn.id/cert-verification',
+        details: 'Prinsip keamanan informasi (CIA Triad), identifikasi ancaman siber, keamanan jaringan dasar, dan praktik perlindungan data.'
+      },
+      {
+        issuer: 'Verified IT & Networking Program',
+        title: 'How the Internet Works Certificate',
+        id: 'VERIFIED-2024-NET',
+        date: 'Tahun Kelulusan: 2024',
+        signatory: 'Authorized IT & Networking Curriculum',
+        verify: 'Status: Terverifikasi pada Portofolio Resmi',
+        details: 'Pemahaman menyeluruh mengenai arsitektur internet global, DNS, HTTP/HTTPS, packet routing, dan komunikasi client-server.'
+      },
+      {
+        issuer: 'Verified Cloud & Container Program',
+        title: 'Deploy Scalable Application on Kubernetes Certificate',
+        id: 'VERIFIED-K8S-CLOUD',
+        date: 'Kategori: Cloud & Container Orchestration',
+        signatory: 'Authorized Cloud Computing Curriculum',
+        verify: 'Status: Terverifikasi pada Portofolio Resmi',
+        details: 'Pengelolaan container terdistribusi, arsitektur Kubernetes cluster, Pods, Services, Deployments, dan skalabilitas aplikasi.'
+      },
+      {
+        issuer: 'Verified Virtualization Infrastructure Program',
+        title: 'Introduction Virtualization with Proxmox VE Certificate',
+        id: 'VERIFIED-PVE-VIRT',
+        date: 'Kategori: Server Virtualization',
+        signatory: 'Authorized Virtualization Infrastructure Curriculum',
+        verify: 'Status: Terverifikasi pada Portofolio Resmi',
+        details: 'Implementasi hypervisor tipe-1 Proxmox Virtual Environment, manajemen Virtual Machine (KVM), LXC Container, serta virtual networking.'
+      }
+    ];
 
-    if (photoInput && portraitImg) {
-      photoInput.addEventListener('change', (e) => {
-        const file = e.target.files && e.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = (ev) => {
-          const dataUrl = ev.target.result;
-          try {
-            localStorage.setItem('mru_hero_photo', dataUrl);
-          } catch (err) {}
-          portraitImg.dataset.fallbackStep = '0';
-          portraitImg.onerror = function () { window.handleHeroPhotoFallback(this); };
-          portraitImg.src = dataUrl;
-          portraitImg.style.display = 'block';
-          if (photoPlaceholder) {
-            photoPlaceholder.classList.add('hidden');
-            photoPlaceholder.classList.remove('flex');
-          }
-          showToast('Foto profil berhasil dimuat!');
-        };
-        reader.readAsDataURL(file);
-      });
+    let currentCertIndex = 0;
+
+    function openCertViewer(index) {
+      currentCertIndex = index;
+      const cert = certificatesData[index];
+      if (!cert) return;
+
+      document.getElementById('cert-view-issuer').textContent = cert.issuer;
+      document.getElementById('cert-view-title').textContent = cert.title;
+      document.getElementById('cert-view-details').textContent = cert.details;
+      document.getElementById('cert-view-id').textContent = cert.id;
+      document.getElementById('cert-view-date').textContent = cert.date;
+      document.getElementById('cert-view-signatory').textContent = cert.signatory;
+      document.getElementById('cert-view-verify').textContent = cert.verify;
+      document.getElementById('cert-view-counter').textContent = `${index + 1} / ${certificatesData.length}`;
+
+      const modal = document.getElementById('cert-viewer-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
     }
+
+    function navigateCert(step) {
+      const total = certificatesData.length;
+      currentCertIndex = (currentCertIndex + step + total) % total;
+      openCertViewer(currentCertIndex);
+    }
+
+    function closeCertViewer() {
+      const modal = document.getElementById('cert-viewer-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Block Save (Ctrl+S) / Print (Ctrl+P) & support Escape / Arrow navigation while Certificate Viewer is open
+    document.addEventListener('keydown', (e) => {
+      const certModal = document.getElementById('cert-viewer-modal');
+      if (!certModal || certModal.classList.contains('hidden')) return;
+
+      if ((e.ctrlKey || e.metaKey) && (e.key.toLowerCase() === 's' || e.key.toLowerCase() === 'p')) {
+        e.preventDefault();
+        showToast('Sertifikat dilindungi (hanya untuk dilihat, tidak dapat diunduh)');
+      } else if (e.key === 'Escape') {
+        closeCertViewer();
+      } else if (e.key === 'ArrowRight') {
+        navigateCert(1);
+      } else if (e.key === 'ArrowLeft') {
+        navigateCert(-1);
+      }
+    });
 
     // 6. Sliding Glass Pill Active Indicator + Scroll Spy + Ambient Orb Parallax
     const navLinks = document.querySelectorAll('.nav-link');
